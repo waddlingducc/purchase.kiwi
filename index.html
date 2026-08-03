@@ -1,27 +1,24 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Redirecting…</title>
-  <meta http-equiv="refresh" content="0; url=https://www.purchase.kiwi/">
-  <link rel="canonical" href="https://www.purchase.kiwi/">
-  <script>
-    window.location.replace("https://www.purchase.kiwi/" + window.location.pathname + window.location.search + window.location.hash);
-  </script>
-  <style>
-    body {
-      font-family: system-ui, sans-serif;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      height: 100vh;
-      margin: 0;
-      background: #fafafa;
-      color: #333;
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redirecting...</title>
+    <script>
+        if (window.location.hostname.startsWith("www.")) {
+            const newHost = window.location.hostname.substring(4);
+            const newUrl =
+                window.location.protocol + "//" +
+                newHost +
+                window.location.pathname +
+                window.location.search +
+                window.location.hash;
+
+            window.location.replace(newUrl);
+        }
+    </script>
 </head>
 <body>
-  <p>Redirecting to <a href="https://www.purchase.kiwi/">www.purchase.kiwi</a>…</p>
+    <p>Redirecting...</p>
 </body>
 </html>
