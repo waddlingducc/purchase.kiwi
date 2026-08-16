@@ -1,24 +1,16 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Redirecting...</title>
-    <script>
-        if (window.location.hostname.startsWith("www.")) {
-            const newHost = window.location.hostname.substring(4);
-            const newUrl =
-                window.location.protocol + "//" +
-                newHost +
-                window.location.pathname +
-                window.location.search +
-                window.location.hash;
-
-            window.location.replace(newUrl);
-        }
-    </script>
+  <meta charset="UTF-8">
+  <meta http-equiv="refresh" content="0; url=https://checkout.purchase.kiwi/checkout-link?cart%5B0%5D%5BproductId%5D=817766%26cart%5B0%5D%5BvariantId%5D=1401746%26cart%5B0%5D%5Bquantity%5D=1">
+  <title>Redirecting...</title>
 </head>
 <body>
-    <p>Redirecting...</p>
+  <p>Redirecting to checkout...</p>
+
+  <script>
+    window.location.href =
+      "https://checkout.purchase.kiwi/checkout-link?cart%5B0%5D%5BproductId%5D=817766&cart%5B0%5D%5BvariantId%5D=1401746&cart%5B0%5D%5Bquantity%5D=1";
+  </script>
 </body>
 </html>
